@@ -22,7 +22,9 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.fawad5885.shopmate",
+      "usesCleartextTraffic": true
     },
     "web": {
       "bundler": "metro",
@@ -34,6 +36,14 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "supabaseUrl": "https://qidibjeohdbhrxryepoa.supabase.co",
+      "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFpZGliamVvaGRiaHJ4cnllcG9hIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjU4OTg3MTMsImV4cCI6MjA4MTQ3NDcxM30.SBrZzzXNnYTigS-vp-IdqI4yWSur060S9Vo7WL-P0kg",
+      "router": {},
+      "eas": {
+        "projectId": "2749e3e6-4917-4ee8-bd3d-57c5023a5111"
+      }
     }
   }
 }
